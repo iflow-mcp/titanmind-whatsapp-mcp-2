@@ -8,7 +8,7 @@ build-backend = "pdm.backend"
 # and use ```twine upload dist/*``` to upload the build
 
 [project]
-name = "titanmind-whatsapp-mcp"
+name = "iflow-mcp_titan-mind-whatsapp-mcp"
 version = "0.1.8"
 description = "MCP server for WhatsApp functionality via Titanmind"
 authors = [
